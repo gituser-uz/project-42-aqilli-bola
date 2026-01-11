@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5faff;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #4db6ac;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+input, select, button {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+button {
+    background: #ffb74d;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background: #ffa726;
+}
+#topicsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+.topicCard {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    padding: 15px;
+    margin: 10px;
+    width: 200px;
+}

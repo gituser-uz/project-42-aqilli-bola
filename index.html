@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aqlli Bola</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>Aqlli Bola</h1>
+        <p>1-4 sinf bolalar uchun interaktiv o‘quv sayti</p>
+    </header>
+
+    <main>
+        <!-- 1-BOSQICH: Qiziqarli Ro'yxatdan o'tish -->
+        <div id="firstStep">
+            <h2>Salom! Ro‘yxatdan o‘ting va o‘rganishni boshlang</h2>
+            <input type="text" id="userName" placeholder="Ismingiz" required>
+            <select id="userClass">
+                <option value="1">1-sinf</option>
+                <option value="2">2-sinf</option>
+                <option value="3">3-sinf</option>
+                <option value="4">4-sinf</option>
+            </select>
+            <button id="goLoginBtn">Davom etish</button>
+        </div>
+
+        <!-- 2-BOSQICH: Login + Parol -->
+        <div id="loginStep" style="display:none;">
+            <h2>Foydalanuvchi Login</h2>
+            <input type="text" id="loginUser" placeholder="Login" required>
+            <input type="password" id="loginPass" placeholder="Parol" required>
+            <button id="loginBtn">Kirish</button>
+        </div>
+
+        <!-- 3-BOSQICH: Test va mavzular -->
+        <div id="testStep" style="display:none;">
+            <h2>Fan va Mavzular</h2>
+            <div id="topicsContainer"></div>
+            <button id="premiumBtn">Premiumga o'tish</button>
+        </div>
+        
+    </main>
+
+<script src="./main.js"></script>
+</body>
+</html>
